@@ -1,0 +1,38 @@
+
+---
+
+## **.gitignore**
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+*.egg-info/
+
+# FAISS / Vector Store
+store.pkl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (if large)
+data/policies/*.txt
+data/policies/*.docx
+*.zip
